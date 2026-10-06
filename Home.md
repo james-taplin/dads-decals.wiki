@@ -4,6 +4,8 @@ Dad's Decals lets you put decals on any Derail Valley loco, tender or wagon: num
 
 ![A tender decorated with Dad's Decals](https://raw.githubusercontent.com/james-taplin/dads-decals/main/docs/images/showcase-tender-herald.webp)
 
+![An S060 tank engine covered in stickers, stripes, cats and placards](https://raw.githubusercontent.com/james-taplin/dads-decals/main/docs/images/showcase-s060-side.webp)
+
 ## Pages
 | Page | What's in it |
 |---|---|
