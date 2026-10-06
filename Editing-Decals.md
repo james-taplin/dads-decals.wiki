@@ -1,5 +1,6 @@
 # Editing decals
 
+![The Edit tab with a decal selected and the colour picker open](https://raw.githubusercontent.com/james-taplin/dads-decals/main/docs/images/gui-edit.png)
 
 Open the **Edit** tab to work on decals you've already placed.
 
