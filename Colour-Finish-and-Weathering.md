@@ -1,6 +1,5 @@
 # Colour, finish and weathering
 
-![The settings sections expanded, with the colour picker open](https://raw.githubusercontent.com/james-taplin/dads-decals/main/docs/images/gui-settings.png)
 
 These sections appear under **Settings for the next decal** in the Place tab, and for the selected decal in the Edit tab.
 

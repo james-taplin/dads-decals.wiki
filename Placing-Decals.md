@@ -1,6 +1,5 @@
 # Placing decals
 
-![The Place tab with the image palette](https://raw.githubusercontent.com/james-taplin/dads-decals/main/docs/images/gui-place-image.png)
 
 ## The panel
 The Decals window has four tabs:
@@ -25,7 +24,6 @@ Section headers with ▼/► (palette categories, *Size and placement*, *Colour*
 
 While placing, the panel shows an **Aiming at:** line and how many parts the preview is drawn on. It's mainly useful if the preview doesn't appear (see [FAQ](FAQ-and-Troubleshooting)).
 
-![Preview following the mouse over a loco](https://raw.githubusercontent.com/james-taplin/dads-decals/main/docs/images/gui-placing-preview.png)
 
 ## Placement options
 These sit just above the palette:

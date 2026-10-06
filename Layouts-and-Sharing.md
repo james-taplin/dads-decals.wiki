@@ -1,6 +1,5 @@
 # Layouts and sharing
 
-![The Layouts tab](https://raw.githubusercontent.com/james-taplin/dads-decals/main/docs/images/gui-layouts.png)
 
 A **layout** is the set of decals on one car. This page covers how layouts are saved, reused and shared.
 

@@ -1,6 +1,5 @@
 # Text and road numbers
 
-![The Place tab in Text mode](https://raw.githubusercontent.com/james-taplin/dads-decals/main/docs/images/gui-place-text.png)
 
 Text decals let you type numbers, names and lettering without making an image first.
 
