@@ -1,8 +1,8 @@
 # Colour, finish and weathering
 
-![The Size and placement, Colour, Finish and Weathering sections](https://raw.githubusercontent.com/james-taplin/dads-decals/main/docs/images/gui-settings.png)
+![The Decal toolbox for a selected text decal ("72V SUPPLY" beside the warning sign): Size and placement, Colour, Finish and Weathering](https://raw.githubusercontent.com/james-taplin/dads-decals/main/docs/images/gui-settings.png)
 
-These sections appear under **Settings for the next decal** in the Place tab, and for the selected decal in the Edit tab.
+These sections are in the **Decal toolbox** window, which pops out beside the main window: for the next decal while you're placing, and for the selected decal while you're editing.
 
 ## Colour
 **Tint** multiplies the decal's colours:
@@ -12,7 +12,7 @@ These sections appear under **Settings for the next decal** in the Place tab, an
 That's why some examples have a white "(tintable)" version.
 
 ### The colour picker
-![The colour picker open for a text colour](https://raw.githubusercontent.com/james-taplin/dads-decals/main/docs/images/gui-colour-picker.png)
+![The colour picker open for a tint: RGB sliders, preset and saved swatches, Save colour and Pick from screen](https://raw.githubusercontent.com/james-taplin/dads-decals/main/docs/images/gui-colour-picker.png)
 
 Every colour field (tint, text colour, outline colour, grime colour) has:
 - a **swatch** showing the current colour;
